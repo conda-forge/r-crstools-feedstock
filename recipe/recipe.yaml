@@ -12,7 +12,7 @@ source:
   sha256: cdbf1e28da9ee25d06a4606fa5961406e8186f9dc8c6d4d1dd5fa8c03981771a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   merge_build_and_host_envs: true
   script: R CMD INSTALL --build .
